@@ -1,0 +1,852 @@
+@media(min-width: 1440px){
+    .round{
+        top: -35px;
+    }
+    .vision2-card{
+        padding: 40px;
+    }
+    .explore-airplaneimg{
+        right: 100px    ;
+    }
+    .currencygrid{
+        grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    }
+}
+@media(min-width: 1281px){
+    .back2{
+        right: -50px;
+    }
+    .testimonial-card{
+        height: 360px;
+    }
+    .photo-gallery{
+        padding: 90px 0 40px 0;
+    }
+    .event-airplane{
+        top: 0;
+    }
+}
+@media(max-width: 1280px){
+    .back2{
+        right: -30px;
+    }
+    .front2 {
+        right: 80px;
+    }
+    .contact-arrow{
+        right: 35px;
+    }
+    .banner-head h1{
+        font-size: 48px;
+    }
+    .tour-head h2{
+        font-size: 60px;
+    }
+    .learning-head h2,
+    .learning-para p,
+    .founder-paragraph{
+        padding-right: 0;
+    }
+    .footer-links ul li a{
+        margin-right: 40px;
+    }
+    .mount {
+        top: -148px;
+    }
+    .exhibition-top p,
+    .bottom-unveil p,
+    .circle-para p,
+    .onlinecourse-para p{
+        font-size: 13px;
+    }
+    .bottom-unveil{
+        margin: 0 15px;
+    }
+    .exhibition-top{
+        height: 100%;
+    }
+    .circle-para{
+        padding: 40px;
+    }
+    .events-header{
+        height: 380px;
+    }
+    .event-yellow{
+        right: 435px;
+    }
+    .contactdesign-head h2{
+        font-size: 58px;
+    }
+    .arrowpencil{
+        right: 45px;
+    }
+    .testimonial-card{
+        height: 100%;
+    }
+    .about-purpose{
+        margin-top: 0;
+    }
+    .photo-gallery {
+        padding: 80px 0 80px 0;
+    }
+    .redarrow {
+        position: absolute;
+        top: -44px;
+        left: 93px;
+    }
+    .event-airplane {
+        position: absolute;
+        top: 0px;
+        right: 80px;
+    }
+}
+@media(max-width: 1024px){
+    .nac-menu ul{
+        gap: 25px;
+    }
+    .footer-links ul li a{
+        margin-right: 30px;
+    }
+    .nuturing-icon {
+        position: absolute;
+        right: 40px;
+        bottom: -20px;
+    }
+    .join-head h2{
+        font-size: 30px;
+    }
+    .founder-paragraph {
+        padding-right: 0px;
+    }
+    .founder-bg{
+        width: 50%;
+    }
+    .first-para,
+    .second-para,
+    .third-para{
+        padding-left: 0;
+    }
+    .mount {
+        top: -116px;
+    }
+    .learning-head h2,
+    .learning-para p{
+        padding: 0;
+    }
+    .air1,
+    .kite,
+    .line{
+        display: none;
+    }
+    .tour-head{
+        padding: 0;
+    }
+    .banner-head h1{
+        padding-left: 0;
+    }
+    .back2 {
+        right: -140px;
+    }
+    .front2 {
+        right: -60px;
+    }
+    .circle-para p,
+    .onlinecourse-para p{
+        font-size: 12px;
+    }
+    .circle-para,
+    .onlinecourse-para{
+        padding: 40px 20px;
+    }
+    .testimonial-card{
+        height: 100%;
+    }
+    .about-purpose{
+        margin-top: 0;
+        padding-top: 0;
+    }
+    .photo-gallery {
+        padding: 60px 0 60px 0;
+    }
+    .event-airplane {
+        position: absolute;
+        top: -10px;
+        right: 30px;
+    }
+    .redarrow {
+        position: absolute;
+        top: -95px;
+        left: 11px;
+    }
+    .event-head h2 {
+        margin-left: 40px;
+    }
+    .green-rectangle .swiper-button-prev {
+        left: 38%;
+    }
+}
+@media(max-width: 993px){
+    .nac-menu{
+        display: none;
+    }
+    #openmenu{
+        display: block;
+        color: var(--nac-darkblue);
+        font-size: 25px;
+    }
+    .back2 {
+        right: -130px;
+    }
+    .front2 {
+        right: -50px;
+    }
+}
+@media(max-width: 821px){
+    .founder-paragraph{
+        padding-right: 0;
+    }
+    .third-para,
+    .second-para,
+    .first-para{
+        padding-left: 0;
+    }
+    .founder-head{
+        margin-left: 0;
+    }
+    .founder-slider{
+        margin-top: -20px;
+    }
+    .founder-bg{
+        width: 50%;
+    }
+    .founder-slider-image{
+        margin: 10px 0;
+    }
+    .about-purpose{
+        margin-top: 0;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .end{
+        display: flex;
+        align-items: end;
+    }
+    .mount{
+        display: none;
+    }
+    .why-choose{
+        padding: 20px 0 20px 0;
+    }
+    .left-vision2,
+    .right-vision2{
+        border-radius: 30px;
+    }
+    .vision2-card{
+        padding: 10px;
+    }
+    .vision2-head h2{
+        font-size: 40px;
+    }
+    .section{
+        padding: 30px 20px;
+    }
+    .front1,.back1, .back2, .backup,.contact-air,
+    .air1, .air2, .career-star{
+        display: none;
+    }
+    .front2{
+        position: relative;
+        top: 0;
+        right: 0;
+    }
+    .contactdiv{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .contact-discover {
+        padding: 20px 0 20px 0;
+    }
+    .empowerning-head h2{
+        padding-right: 0;
+        font-size: 40px;
+    }
+    .learning-head h2,
+    .learning-para p{
+        padding: 0;
+    }
+    .explore-airplaneimg{
+        display: none;
+    }
+    .offering-kite{
+        right: 20px;
+    }
+    .coming-soon::after{
+        background: transparent;
+    }
+}
+@media(max-width: 768px){
+    .resource-left-border,
+    .resource-right-border,
+    .orange-arrow,
+    .right-bg-border2{
+        z-index: -1;
+    }
+    .animate-up-down,
+    .animate-left-right-2{
+        animation: none;
+    }
+    .resource-rectangle, .worldola-pencil, .offering-line, .offering-kite,
+    .resource-graph, .resource-reacttambola, .resource-tamboladots, .worldola-zigzagdown,
+    .resource-trophy, .resource-lefttrophy, .worldola-rightbgcircle, .worldola-zigzagup,
+    .resource-react, .paint, .kite, .line, .resource-rightborder,
+    .resource-idot, .yellow-trophy, .resource-airplane, .half-orange,
+    .reactteam, .pencil1, .pencil2, .resource-halfbgcircle, .pocket-border, .explore-airplaneimg,
+    .yellowstarteam, .react, .air1, .air2, .join-leftborder,
+    .bluearrowteam, .pink-arrow2, .resource-left-border, .offering-zigzagup, .offering-zigzagdown,
+    .teamorange-rectangle, .tour-front, .orange-rectangle,
+    .reactteam2, .vector, .mount, .event-yellow, .career-star,
+    .yellow-star, .cloud, .event-boy, .event-rectangle, .right-border-empowering,
+    .graph, .small-zigzag, .event-airplane, .redarrow,
+    .boy,.purple-rectangle, .books, .exploreworld-leftborder,
+    .sun, .orange-rectanglebottom, .contact-air, .financial-trophy,
+    .arrowpencil,.pink-arrow-air, .zigzag, .exploreworld-react,
+    .back1, .back2, .front1, .contact-arrow, .career-bordercircle{
+        display: none;
+    }
+    .educational-content .educational-head h2,
+    .short-course-head h2,
+    .exhibition-head h2,
+    .exhibitions-head h2,
+    .empowerning-head h2,
+    .joinpurple-head h2,
+    .inspire-head h2,
+    .explore-world h2,
+    .support-head h2,
+    .cta-design-content h3{
+        font-size: 30px;
+    }
+    .memory-card-head h2,
+    .ourstory-head h2,
+    .vision-mission-head h2,
+    .vision2-head h2,
+    .founder-head h2,
+    .purose-head h2,
+    .difference-head h2,
+    .benefits h2,
+    .event-head h2,
+    .tour-head h2,
+    .success-head h2,
+    .join-network h2,
+    .comprehensive-head h2,
+    .video-content h3,
+    .coming-soon-head h2{
+        font-size: 40px;
+    }
+    .video-content p{
+        font-size: 35px;
+    }
+    .memory-card-head h4,
+    .currency-head h4,
+    .worldola-para h4,
+    .blog-detail-head h2{
+        font-size: 20px;
+    }
+    .success-head h2{
+        padding: 0;
+    }
+    .banner-head h1{
+        font-size: 45px;
+        text-align: left;
+    }
+    .banner-head h1{
+        padding-left: 0;
+    }
+    .tour-back{
+        margin-bottom: 20px;
+    }
+    .centerhead h2,
+    .contactdesign-head h2,
+    .contactlocation-head h2{
+        font-size: 40px;
+        margin-bottom: 25px;
+    }
+    .main-head h2,
+    .learning-head h2{
+        font-size: 30px;
+    }
+    .unveil-head h2,
+    .short-course-head2 h3,
+    .exhibition-head2 h3,
+    .join-head h2{
+        font-size: 25px;
+    }
+    .educational-para h4,
+    .curious-head h3{
+        font-size: 18px;
+    }
+    .board-gamehead2 h2{
+        text-align: left;
+        font-size: 40px;
+    }
+    .pb{
+        padding-bottom: 20px;
+    }
+    .pt{
+        padding-top: 20px;
+    }
+    .memory-para p{
+        visibility: visible;
+        opacity: 1;
+    }
+    .knowledge-carddesign{
+        margin-bottom: 20px;
+    }
+    .board-game {
+        padding: 30px 0;
+    }
+    .footer-links ul li a{
+        margin-right: 30px;
+    }
+    .cloudteam{
+        display: none;
+    }
+    .team-card,
+    .teamcardBox{
+        margin: 50px 10px;
+    }
+    .teamcard{
+        margin-top: -60px;
+    }
+    .bottom-unveil{
+        margin: 0;
+    }
+    .nuturing-icon {
+        position: absolute;
+        right: 30px;
+        bottom: -28px;
+    }
+    .testimonial-para p{
+        padding: 0;
+    }
+    .firsttesti::after,
+    .secondtesti::after{
+        left: -10px;
+    }
+    .testimonial{
+        padding: 30px 20px;
+    }
+    .why-choose, .video-gallery, .photo-gallery{
+        padding: 20px 0 20px 0;
+    }
+    .section{
+        padding: 30px 20px;
+    }
+    .left-vision2,
+    .right-vision2{
+        border-radius: 30px;
+        margin: 20px 0;
+    }
+    .vision2-card{
+        padding: 30px;
+    }
+    .founder-paragraph{
+        padding-right: 0;
+    }
+    .third-para,
+    .second-para,
+    .first-para{
+        padding-left: 0;
+    }
+    .founder-head{
+        margin-left: 0;
+    }
+    .founder-slider{
+        margin-top: -20px;
+    }
+    .founder-bg{
+        width: 50%;
+    }
+    .founder-slider-image{
+        margin: 10px 0;
+    }
+    .about-purpose{
+        margin-top: 0;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .end{
+        display: flex;
+        align-items: end;
+    }
+    .front2{
+        position: relative;
+        top: 0;
+        right: 0;
+    }
+    .contactdiv{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .contact-discover {
+        padding: 20px 0 20px 0;
+    }
+    .events-header{
+        height: auto;
+    }
+    .event-gallery{
+        margin-top: 20px;
+    }
+    .empowerning-head h2{
+        padding-right: 0;
+    }
+    .discover-icon{
+        bottom: 0px;
+        right: 10px;
+    }
+    .experiential-icon{
+        bottom: -10px;
+        right: 40px;
+    }
+    .learning-head h2,
+    .learning-para p{
+        padding-right: 0;
+    }
+    .green-rectangle{
+        padding: 20px;
+        margin-left: -100px;
+    }
+    .video-gallery .swiper-slide-active{
+        transform: scale(1);
+    }
+    .video-gallery .swiper-slide{
+        margin-top: 0px;
+        opacity: 1;
+    }
+    .testimonial-card{
+        height: 100%;
+    }
+    .round{
+        display: none;
+    }
+    .testimonial::after{
+        height: 100%;
+    }
+    .testimonial-card{
+        flex-wrap: wrap;
+        justify-content: end;
+    }
+    .bottom-quote{
+        right: 175px;
+    }
+    .testimonila-left{
+        margin-top: 10px;
+    }
+    .star{
+        display: none;
+    }
+    .whychoosehead{
+        padding-bottom: 0;
+    }
+    footer{
+        background-position: bottom;
+    }
+    .discover-div p{
+        padding-right: 0;
+    }
+    .nuturing-card{
+        height: 335px;
+    }
+    .video-content{
+        padding: 20px;
+    }
+    .green-rectangle .swiper-button-next, 
+    .green-rectangle .swiper-button-prev{
+        top: 50% !important;
+        transform: translateY(-50%);
+    }
+    .green-rectangle .swiper-button-next{
+        right: 0%;
+    }
+    .green-rectangle .swiper-button-prev{
+        left: -23px;
+    }
+    .secondtesti{
+        margin-top: 0;
+    }
+    .coming-soon::after{
+        background: transparent;
+    }
+    .coming-soon-logo img{
+        margin-bottom: 20px;
+        max-width: 180px;
+    }
+    .coming-soon{
+        height: 100%;
+    }
+    .photogallery{
+        column-count: 2;
+    }
+    .blog-detail-links{
+        margin-top: 20px;
+    }
+}
+@media(max-width: 570px){
+    .navbar-explorebtn{
+        display: none;
+    }
+    .resource-airplane {
+        z-index: -1;
+        width: 225px;
+        top: -50px;
+    }
+    .memory-card-design{
+        margin-top: 20px;
+    }
+    .boardgamedesign > .row{
+        flex-direction: column-reverse;
+    }
+    .world-para p,
+    .footer-contact a{
+        text-align: left;
+    }
+    .footer-design{
+        flex-wrap: wrap;
+    }
+    .footer-links{
+        margin-top: 10px;
+    }
+    .footer-links ul{
+
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    .footer-links ul li a{
+        margin-left: 0px;
+        margin-right: 10px;
+    }
+    .educational-image{
+        margin-top: 10px;
+    }
+    .navbar-design{
+        padding: 15px 0;
+    }
+    .nac-programs{
+        background-position: center;
+    }
+    .bredcrumb-head h1{
+        font-size: 30px;
+    }
+    .unveil{
+        padding: 20px 0 20px 0;
+    }
+    .unveil-card{
+        margin-bottom: 20px;
+    }
+    .bottom-unveil{
+        position: relative;
+        bottom: 0;
+        transform: scaleY(1);
+        margin: 0;
+    }
+    .short-course,
+    .online-course,
+    .nurturing{
+        padding: 20px 0;
+    }
+    .lastcircle,
+    .middlecard{
+        margin: 10px 0;
+    }
+    .exhibitions-card{
+        margin-bottom: 20px;
+    }
+    .online-course .container > .row,
+    .founder .container > .row{
+        flex-direction: column-reverse;
+    }
+    .exhibition-head2 h3,
+    .exhibition-head h2,
+    .unveil-head h2{
+        text-align: left;
+    }
+    .nuturing-icon{
+        display: none;
+    }
+    .join-head h2{
+        font-size: 25px;
+        margin-top: 20px;
+    }
+    .circle-image img,
+    .onlinecourse-image img,
+    .unveil-image img{
+        width: 100%;
+    }
+    .ourstory-para{
+        padding: 0 0;
+    }
+    .ourstory-head h2{
+        text-align: left;
+    }
+    .vision-image img{
+        margin-top: 0;
+    }
+    .vision{
+        padding-top: 20px;
+    }
+    .vision-card{
+        margin-left: 0;
+    }
+    .vision-card .vision-para{
+        padding: 0;
+    }
+    .visionmission-content{
+        padding: 30px;
+    }
+    .vision-card{
+        background: var(--nac-white);
+        box-shadow: var(--nac-darkshadow);
+        padding: 20px;
+    }
+    .vision-icon{
+        margin-top: -55px;
+    }
+    .vision2target-icon {
+        position: absolute;
+        top: -26px;
+        right: -30px;
+        transform: rotate(10deg);
+    }
+    .mount, .yellow-trophy{
+        display: none;
+    }
+    .difference-nac{
+        padding-left: 20px;
+    }
+    .differnce-nac{
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .firsttesti{
+        margin-right: 0;
+    }
+    .founder-slider{
+        margin-top: 0;
+        padding: 20px;
+    }
+    .founder-bg{
+        width: 100%;
+    }
+    .unveil-head p{
+        text-align: left;
+    }
+    .learning-game-image{
+        margin-bottom: 20px;
+    }
+    .experiential-icon{
+        display: none;
+    }
+    .green-rectangle{
+        margin-left: 0;
+        padding: 20px;
+    }
+    .empowering-education,
+    .success{
+        padding: 20px;
+    }
+    .empowering-image {
+        padding: 0px;
+        margin-bottom: 20px;
+    }
+    .banner-head h1 {
+        font-size: 30px;
+        text-align: left;
+        line-height: 30px;
+        padding-left: 0;
+    }
+    .event-head h2{
+        margin-left: 0;
+        padding: 0 20px;
+    }
+    .event-head h2::after{
+        display: none;
+    }
+    .educational-para h4{
+        padding-right: 0;
+    }
+    .heritageimg, .knowledge-image, .board-gameimage {
+        justify-content: center;
+    }
+    .board-gameimage img{
+        border-radius: 8px;
+    }
+    .comprehensive-image, .career-content, .numismatics-image, .banner-content{
+        margin-bottom: 20px;
+    }
+    .nuturing-card{
+        height: 165px;
+    }
+    .back h2{
+        font-size: 23px;
+        margin-bottom: 10px;
+    }
+    .back p{
+        font-size: 13px;
+    }
+    .feature-name h5{
+        font-size: 16px;
+    }
+    .transformation-image{
+        display: none;
+    }
+    .hands{
+        margin-bottom: 0;
+    }
+    .hands p, .hands h5, .curriculum h5, .curriculum p{
+        text-align: left;
+    }
+    .video-gallery .swiper-pagination{
+        bottom: 0;
+        width: 100%;
+    }
+    .btnflex{
+        gap: 10px;
+    }
+    .enddiv{
+        justify-content: start;
+    }
+    .purpose-para p{
+        font-size: 24px;
+    }
+    .supported-image img{
+        max-width: 130px;
+    }
+    .photogallery{
+        column-count: 1;
+    }
+    .themebtn1{
+        padding: 14px 10px 12px 10px;
+    }
+    .nac-logo img {
+        width: 120px;
+    }
+    #formdesignclose{
+        width: 100%;
+        padding: 20px;
+    }
+    .centerhead h2, .contactdesign-head h2, .contactlocation-head h2{
+        font-size: 30px;
+    }
+    footer{
+        background: linear-gradient(44deg, var(--nac-lightblue), transparent);
+    }
+}
+@media(max-width: 360px){
+    .differnce-para{
+        padding-right: 20px;
+    }
+    .nuturing-card{
+        height: 165px;
+    }
+}
